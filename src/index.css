@@ -1,0 +1,19 @@
+/* Immagini delle card tutte alte uguali */
+.article-img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Il riassunto nelle card si ferma dopo 6 righe */
+.article-summary {
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Immagine grande nella pagina dettaglio */
+.detail-img {
+  max-height: 450px;
+  object-fit: cover;
+}
